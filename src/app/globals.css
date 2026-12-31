@@ -8,8 +8,16 @@
   --font-mono:
     var(--font-jet-brains-mono), ui-monospace, SFMono-Regular, monospace;
   /* custom color palate */
-  --color-primary-deep: #457a4c;
-  --color-secondary-mid: #64b37c;
-  --color-accent-bright: #93d486;
-  --color-surface-tint: #dcefc4;
+  --color-neo-base: #e1f4f3;
+  --color-neo-dark: #333333;
+  --color-neo-muted: #706c61;
+  --color-neo-light: #ffffff;
+  --color-neo-shadow: #bed6d5;
+  /* custom box shadow */
+  --shadow-neo-out: 6px 6px 14px #bed6d5, -6px -6px 14px #ffffff;
+  --shadow-neo-out-hover: 8px 8px 18px #b6cecd, -8px -8px 18px #ffffff;
+  --shadow-neo-in: inset 5px 5px 10px #bed6d5, inset -5px -5px 10px #ffffff;
+  --shadow-neo-dark-in: inset 4px 4px 8px #1f1f1f, inset -4px -4px 8px #474747;
+  --shadow-neo-sm: 4px 4px 10px #bed6d5, -4px -4px 10px #ffffff;
+  --shadow-neo-sm-in: inset 3px 3px 6px #bed6d5, inset -3px -3px 6px #ffffff;
 }
