@@ -7,4 +7,9 @@
     var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
   --font-mono:
     var(--font-jet-brains-mono), ui-monospace, SFMono-Regular, monospace;
+  /* custom color palate */
+  --color-primary-deep: #457a4c;
+  --color-secondary-mid: #64b37c;
+  --color-accent-bright: #93d486;
+  --color-surface-tint: #dcefc4;
 }
