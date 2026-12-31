@@ -1345,17 +1345,3 @@ The portfolio is ready for production when:
 **Final Product Objective:**
 
 Deliver a professional, visually consistent, highly performant personal portfolio that positions Heri Hermansyah as a capable Frontend Web Developer and converts visitors into professional opportunities.
-
-## **Important implementation decisions**
-
-Before development, there are four details worth resolving:
-
-1\. **Neumorphism vs. Glassmorphism:** Your main design direction is Neumorphism, but the project-card acceptance criterion mentions Glassmorphism. I recommend keeping Neumorphism as the global design language unless you intentionally want a different project-card style.
-
-2\. **Projects page:** You mention `projects.ts` in the acceptance criteria, but there is no Projects page in the sitemap. A dedicated `/projects` page would make the portfolio more convincing to freelance clients and recruiters.
-
-3\. **Contact form backend:** The PRD defines the frontend and submission behavior, but the email delivery provider still needs to be selected.
-
-4\. **Real content:** Actual work experience, skill entries, profile image, CV PDF, and social media URLs need to be supplied before production.
-
-**My recommended next step:** Turn this PRD into a phased implementation plan with a complete component checklist and file-by-file development sequence for Next.js in VS Code.
