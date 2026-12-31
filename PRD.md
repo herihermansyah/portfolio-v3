@@ -1,7 +1,3 @@
-I've structured your requirements into a professional Product Requirements Document (PRD), suitable for use as the development blueprint in VS Code, Cursor, or an AI coding agent.
-
-I've also clarified the architecture, component specifications, animation system, performance requirements, and acceptance criteria so implementation can proceed systematically.
-
 # Product Requirements Document (PRD)
 
 ## Heri Hermansyah — Personal Portfolio Website
