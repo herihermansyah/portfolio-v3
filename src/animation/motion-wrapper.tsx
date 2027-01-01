@@ -51,8 +51,10 @@ function resolveTransition(
 /*                               1. MotionWrapper                             */
 /* -------------------------------------------------------------------------- */
 
-export interface MotionWrapperProps
-  extends Omit<HTMLMotionProps<"div">, "transition" | "variants" | "tap"> {
+export interface MotionWrapperProps extends Omit<
+  HTMLMotionProps<"div">,
+  "transition" | "variants" | "tap"
+> {
   /** Named preset from `src/animation/presets.ts` (default: `"fadeUp"`). */
   preset?: AnimationPresetName;
   /** Custom variants overriding the named preset when supplied. */
@@ -154,8 +156,10 @@ MotionWrapper.displayName = "MotionWrapper";
 /*                       2. MotionStagger & MotionItem                        */
 /* -------------------------------------------------------------------------- */
 
-export interface MotionStaggerProps
-  extends Omit<HTMLMotionProps<"div">, "variants"> {
+export interface MotionStaggerProps extends Omit<
+  HTMLMotionProps<"div">,
+  "variants"
+> {
   /** Delay between each direct `MotionItem` child (seconds). */
   stagger?: number;
   /** Initial delay before the first child animates (seconds). */
@@ -244,8 +248,10 @@ MotionItem.displayName = "MotionItem";
 /*                              3. MotionPresence                             */
 /* -------------------------------------------------------------------------- */
 
-export interface MotionPresenceProps
-  extends Omit<HTMLMotionProps<"div">, "variants"> {
+export interface MotionPresenceProps extends Omit<
+  HTMLMotionProps<"div">,
+  "variants"
+> {
   /** Controls mount/unmount with smooth open & exit fade transitions. */
   isOpen: boolean;
   /** Optional custom variants (defaults to `exitFade`). */
@@ -329,7 +335,11 @@ export const MotionScroll = React.forwardRef<HTMLDivElement, MotionScrollProps>(
     });
 
     const y = useTransform(smoothProgress, [0, 1], [0, -offset]);
-    const opacity = useTransform(smoothProgress, [0, 0.15, 0.85, 1], [0.85, 1, 1, 0.85]);
+    const opacity = useTransform(
+      smoothProgress,
+      [0, 0.15, 0.85, 1],
+      [0.85, 1, 1, 0.85],
+    );
     const scale = useTransform(smoothProgress, [0, 0.5, 1], [0.98, 1, 0.99]);
 
     // When reduced motion is preferred, keep element static for comfort
@@ -393,8 +403,10 @@ MotionLayout.displayName = "MotionLayout";
 /*                             6. MotionTypewriter                            */
 /* -------------------------------------------------------------------------- */
 
-export interface MotionTypewriterProps
-  extends Omit<HTMLMotionProps<"span">, "children"> {
+export interface MotionTypewriterProps extends Omit<
+  HTMLMotionProps<"span">,
+  "children"
+> {
   /** Text string to animate character by character. */
   text: string;
   /** Delay between characters in seconds (default: `0.035`). */
@@ -471,7 +483,7 @@ export const MotionTypewriter = React.forwardRef<
         {showCursor && (
           <motion.span
             aria-hidden="true"
-            className="ml-0.5 inline-block h-[1em] w-[2px] bg-current"
+            className="ml-0.5 inline-block h-[1em] w-0.5 bg-current"
             animate={{ opacity: [1, 0, 1] }}
             transition={{
               duration: 0.9,

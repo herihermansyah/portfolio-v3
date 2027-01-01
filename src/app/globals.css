@@ -13,15 +13,14 @@
   --neo-error: #c24141;
   --neo-ring: #333333;
 
-  --neo-shadow-out: 6px 6px 14px #bed6d5, -6px -6px 14px #ffffff;
-  --neo-shadow-out-hover: 8px 8px 18px #b6cecd, -8px -8px 18px #ffffff;
-  --neo-shadow-in: inset 5px 5px 10px #bed6d5, inset -5px -5px 10px #ffffff;
+  --neo-shadow-out: 3px 3px 7px #bed6d5, -3px -3px 7px #ffffff;
+  --neo-shadow-out-hover: 4px 4px 8px #b6cecd, -4px -4px 8px #ffffff;
+  --neo-shadow-in: inset 2px 2px 10px #bed6d5, inset -2px -2px 10px #ffffff;
   --neo-shadow-dark-in: inset 4px 4px 8px #1f1f1f, inset -4px -4px 8px #474747;
   --neo-shadow-sm: 4px 4px 10px #bed6d5, -4px -4px 10px #ffffff;
   --neo-shadow-sm-in: inset 3px 3px 6px #bed6d5, inset -3px -3px 6px #ffffff;
 }
 
-/* Dark theme palette — designed separately instead of inverting light colors */
 .dark {
   --neo-base: #232727;
   --neo-dark: #edf6f5;
@@ -31,9 +30,9 @@
   --neo-error: #f87171;
   --neo-ring: #9dd4d1;
 
-  --neo-shadow-out: 6px 6px 14px #171a1a, -6px -6px 14px #2f3535;
-  --neo-shadow-out-hover: 8px 8px 18px #141717, -8px -8px 18px #333a3a;
-  --neo-shadow-in: inset 5px 5px 10px #171a1a, inset -5px -5px 10px #2f3535;
+  --neo-shadow-out: 3px 3px 7px #171a1a, -3px -3px 7px #2f3535;
+  --neo-shadow-out-hover: 4px 4px 8px #141717, -4px -4px 8px #333a3a;
+  --neo-shadow-in: inset 2px 2px 5px #171a1a, inset -2px -2px 5px #2f3535;
   --neo-shadow-dark-in: inset 4px 4px 8px #111313, inset -4px -4px 8px #343a3a;
   --neo-shadow-sm: 4px 4px 10px #171a1a, -4px -4px 10px #2f3535;
   --neo-shadow-sm-in: inset 3px 3px 6px #171a1a, inset -3px -3px 6px #2f3535;
