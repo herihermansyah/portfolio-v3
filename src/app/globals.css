@@ -1,23 +1,67 @@
 @import "tailwindcss";
 
-@theme {
+/* Enable class-based dark mode for next-themes (`<html class="dark">`) in Tailwind v4 */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Light theme palette & neumorphic shadow tokens (from PRD & UI kit) */
+:root {
+  --neo-base: #e1f4f3;
+  --neo-dark: #333333;
+  --neo-muted: #706c61;
+  --neo-light: #ffffff;
+  --neo-shadow: #bed6d5;
+  --neo-error: #c24141;
+  --neo-ring: #333333;
+
+  --neo-shadow-out: 6px 6px 14px #bed6d5, -6px -6px 14px #ffffff;
+  --neo-shadow-out-hover: 8px 8px 18px #b6cecd, -8px -8px 18px #ffffff;
+  --neo-shadow-in: inset 5px 5px 10px #bed6d5, inset -5px -5px 10px #ffffff;
+  --neo-shadow-dark-in: inset 4px 4px 8px #1f1f1f, inset -4px -4px 8px #474747;
+  --neo-shadow-sm: 4px 4px 10px #bed6d5, -4px -4px 10px #ffffff;
+  --neo-shadow-sm-in: inset 3px 3px 6px #bed6d5, inset -3px -3px 6px #ffffff;
+}
+
+/* Dark theme palette — designed separately instead of inverting light colors */
+.dark {
+  --neo-base: #232727;
+  --neo-dark: #edf6f5;
+  --neo-muted: #9aa7a6;
+  --neo-light: #303636;
+  --neo-shadow: #171a1a;
+  --neo-error: #f87171;
+  --neo-ring: #9dd4d1;
+
+  --neo-shadow-out: 6px 6px 14px #171a1a, -6px -6px 14px #2f3535;
+  --neo-shadow-out-hover: 8px 8px 18px #141717, -8px -8px 18px #333a3a;
+  --neo-shadow-in: inset 5px 5px 10px #171a1a, inset -5px -5px 10px #2f3535;
+  --neo-shadow-dark-in: inset 4px 4px 8px #111313, inset -4px -4px 8px #343a3a;
+  --neo-shadow-sm: 4px 4px 10px #171a1a, -4px -4px 10px #2f3535;
+  --neo-shadow-sm-in: inset 3px 3px 6px #171a1a, inset -3px -3px 6px #2f3535;
+}
+
+/* Expose CSS variables to Tailwind utility classes via @theme inline */
+@theme inline {
   --font-sans:
     var(--font-plus-jakarta-sans), ui-sans-serif, system-ui, sans-serif;
   --font-heading:
     var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
   --font-mono:
     var(--font-jet-brains-mono), ui-monospace, SFMono-Regular, monospace;
-  /* custom color palate */
-  --color-neo-base: #e1f4f3;
-  --color-neo-dark: #333333;
-  --color-neo-muted: #706c61;
-  --color-neo-light: #ffffff;
-  --color-neo-shadow: #bed6d5;
-  /* custom box shadow */
-  --shadow-neo-out: 6px 6px 14px #bed6d5, -6px -6px 14px #ffffff;
-  --shadow-neo-out-hover: 8px 8px 18px #b6cecd, -8px -8px 18px #ffffff;
-  --shadow-neo-in: inset 5px 5px 10px #bed6d5, inset -5px -5px 10px #ffffff;
-  --shadow-neo-dark-in: inset 4px 4px 8px #1f1f1f, inset -4px -4px 8px #474747;
-  --shadow-neo-sm: 4px 4px 10px #bed6d5, -4px -4px 10px #ffffff;
-  --shadow-neo-sm-in: inset 3px 3px 6px #bed6d5, inset -3px -3px 6px #ffffff;
+
+  /* Custom color palette */
+  --color-neo-base: var(--neo-base);
+  --color-neo-dark: var(--neo-dark);
+  --color-neo-muted: var(--neo-muted);
+  --color-neo-light: var(--neo-light);
+  --color-neo-shadow: var(--neo-shadow);
+  --color-neo-error: var(--neo-error);
+  --color-neo-ring: var(--neo-ring);
+
+  /* Custom box shadows */
+  --shadow-neo-out: var(--neo-shadow-out);
+  --shadow-neo-out-hover: var(--neo-shadow-out-hover);
+  --shadow-neo-in: var(--neo-shadow-in);
+  --shadow-neo-dark-in: var(--neo-shadow-dark-in);
+  --shadow-neo-sm: var(--neo-shadow-sm);
+  --shadow-neo-sm-in: var(--neo-shadow-sm-in);
 }
