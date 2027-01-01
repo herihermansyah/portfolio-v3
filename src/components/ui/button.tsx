@@ -19,14 +19,14 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        // Secondary: soft raised surface matching "Save" / "Cancel" / "Small" in UI kit
+        // Primary: soft raised surface matching "Save" / "Cancel" / "Small" in UI kit
         primary: [
           "bg-neo-base text-neo-dark shadow-neo-out",
           "hover:-translate-y-0.5 hover:shadow-neo-out-hover",
           "active:translate-y-0 active:shadow-neo-in",
         ],
 
-        // Primary: high-contrast dark pill matching "Get started" in UI kit
+        // Secondary: high-contrast dark pill matching "Get started" in UI kit
         secondary: [
           "bg-neo-dark text-neo-light shadow-neo-out",
           "hover:-translate-y-0.5 hover:shadow-neo-out-hover hover:opacity-95",
