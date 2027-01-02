@@ -464,7 +464,7 @@ export const MotionTypewriter = React.forwardRef<
             },
           },
         }}
-        className={cn("inline-flex items-center", className)}
+        className={cn("inline-flex flex-wrap items-center", className)}
         {...props}
       >
         {characters.map((char, index) => (
